@@ -28,6 +28,7 @@ Two governance, risk and compliance projects, with the full documents.
 - [Full case study (PDF)](risk-assessment/Risk%20Assessment%20Case%20Study.pdf)
 - [Risk register (Excel)](risk-assessment/Risk%20Register.xlsx)
 - [Executive summary (Word)](risk-assessment/Executive%20Risk%20Summary.docx)
+- The same register, live in an app: [GRC Platform](https://github.com/IkudoJR/GRC-System)
 
 > Simulated case from LabList (GRC-RISK-001). The company, people and events are fictional. The original case packet is in the PDF's appendix with permission and is not my work. I used an AI assistant for feedback, scoring suggestions, and the final wording and editing.
 
